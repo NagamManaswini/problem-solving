@@ -6,12 +6,15 @@ class Solution:
                 freq[i]=1
             else:
                 freq[i]+=1
+            if freq[i]>len(nums)//2:
+                return i
+        '''
         max=0
         maj=0
         for i in freq:
             if freq[i]>max:
                 max=freq[i]
                 maj=i
-        return maj
+        return maj'''
 
         
