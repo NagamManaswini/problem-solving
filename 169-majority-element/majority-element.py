@@ -1,8 +1,11 @@
 class Solution:
-    def majorityElement(self, nums: List[int]) -> int:
+    def majorityElement(self, nums: list[int]) -> int:
         freq={}
         for i in nums:
-            freq[i]=freq.get(i,0)+1
+            if i not in freq:
+                freq[i]=1
+            else:
+                freq[i]+=1
         max=0
         maj=0
         for i in freq:
@@ -10,3 +13,5 @@ class Solution:
                 max=freq[i]
                 maj=i
         return maj
+
+        
