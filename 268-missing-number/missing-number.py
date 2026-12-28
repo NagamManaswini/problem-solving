@@ -1,12 +1,19 @@
 class Solution:
     def missingNumber(self, nums: list[int]) -> int:
-        x=0
         y=len(nums)
+        '''
+        z=0
+        p=0
+
         for i in range(len(nums)):
-            x+=nums[i]
+            p+=nums[i]
         z=(y*(y+1))//2
-        return z-x
-            
+        return z-p'''
+        for i in range(y):
+            y=y^i^nums[i]
+        return y
+
+
 
 
         
