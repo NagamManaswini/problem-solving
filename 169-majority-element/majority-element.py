@@ -16,5 +16,15 @@ class Solution:
                 max=freq[i]
                 maj=i
         return maj'''
+        majelem=None
+        count=0
+        for num in nums:
+            if count==0:
+                majelem=num
+            if num==majelem:
+                count+=1
+            else:
+                count-=1
+
 
         
